@@ -1,0 +1,116 @@
+/* ====== Dracula Theme Variáveis (use se não estiver importando do styles.css) ====== */
+:root {
+  --dracula-bg: #282A36;
+  --dracula-current: #44475A;
+  --dracula-selection: #44475A;
+  --dracula-panel: #1E1F29;
+  --dracula-comment: #6272A4;
+  --dracula-text: #F8F8F2;
+
+  --border: rgba(255,255,255,0.06);
+  --muted: #bfc7e6;
+}
+
+/* ====== CARD BASE ====== */
+.course-card {
+  width: 260px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  overflow: hidden;
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.45);
+}
+
+.card-body {
+  padding: 14px;
+}
+
+/* ====== TEXTOS ====== */
+.card-title {
+  margin: 0 0 6px 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--dracula-text);
+}
+
+.card-sub {
+  margin: 0 0 12px 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* ====== PROGRESSO ====== */
+.progress-wrap {
+  width: 100%;
+  height: 8px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #6272A4, #44475A);
+  transition: width .4s ease;
+}
+
+.progress-text {
+  margin: 8px 0 10px 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+/* ====== TAGS ====== */
+.tag-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  display: inline-block;
+  padding: 6px 8px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.05);
+  color: var(--dracula-comment);
+  font-size: 0.78rem;
+}
+
+.course-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+.course-card-link:hover {
+  text-decoration: none;
+}
+
+/* ==== Aumentar largura real da página de detalhes ==== */
+.course-details-page,
+.course-details-page.container {
+  width: 100%;
+  max-width: 1400px !important;
+  margin: 40px auto;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-bottom: 60px;
+}
+
+/* Garante que os painéis expandam */
+.course-details-page .panel {
+  width: 100%;
+}
+
+/* Remove limitações herdadas da grid da HOME */
+.course-details-page .main-grid,
+.course-details-page main,
+.course-details-page aside {
+  display: block !important;
+  width: 100% !important;
+}

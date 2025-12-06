@@ -1,0 +1,112 @@
+.vagas-page {
+  padding-top: 40px;
+  padding-bottom: 60px;
+}
+
+.vagas-title {
+  font-size: 2rem;
+  margin-bottom: 24px;
+}
+
+.vagas-user {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.vagas-avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--accent-cyan);
+}
+
+.vagas-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* card */
+.vaga-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px;
+  gap: 20px;
+}
+
+/* título da vaga */
+.vaga-info h3 {
+  margin: 0 0 8px 0;
+}
+
+/* porcentagem */
+.compat {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: var(--accent-cyan);
+}
+
+/* ------------------------------------ */
+/*   LADO DIREITO (botão + barra)       */
+/* ------------------------------------ */
+
+.vaga-side {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 180px;      /* largura unificada */
+  align-items: center;
+}
+
+/* botão ver vaga */
+.vaga-btn {
+  width: 100% !important;
+  text-align: center;
+  justify-content: center;
+  padding: 8px 12px;
+  border-radius: 10px;
+}
+
+
+/* barra */
+.compat-bar {
+  width: 100%;
+  height: 8px;
+  background: rgba(255,255,255,0.06);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+/* preenchimento */
+.compat-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent-magenta), var(--accent-cyan));
+  transition: width .4s ease;
+}
+
+.compat-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.compat-bar {
+  flex: 1;
+  height: 8px;
+  background: rgba(255,255,255,0.06);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.compat-num {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--accent-cyan);
+  min-width: 34px;
+  text-align: right;
+}

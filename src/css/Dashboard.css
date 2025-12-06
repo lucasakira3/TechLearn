@@ -1,0 +1,99 @@
+/* --- LAYOUT DO PERFIL: FAZER AS DUAS COLUNAS TEREM A MESMA ALTURA --- */
+.perfil-layout {
+  display: flex;
+  align-items: stretch;
+  /* <-- faz as duas colunas ficarem da MESMA ALTURA */
+  gap: 40px;
+  width: 100%;
+}
+
+/* Coluna esquerda (perfil) */
+.perfil-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  flex: 1.2;
+}
+
+/* Coluna direita (DASHBOARD) */
+.perfil-right {
+  width: 600px;
+  /* mais largo */
+  display: flex;
+  flex-direction: column;
+  flex: 1.8;
+}
+
+/* Dashboard ocupa TODO o espaço vertical disponível */
+.dashboard {
+  flex: 1;
+  /* <-- isso faz o dashboard IGUALAR a altura da coluna esquerda */
+  background: var(--panel);
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  box-sizing: border-box;
+}
+
+/* Gráficos expandem horizontalmente sem crescer para baixo */
+.dashboard canvas {
+  width: 100% !important;
+  height: auto !important;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  width: 100%;
+}
+
+.dashboard-item {
+  background: var(--panel);
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+/* ===== RESPONSIVE DASHBOARD ===== */
+
+@media (max-width: 900px) {
+  .perfil-layout {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .perfil-left,
+  .perfil-right {
+    width: 100%;
+    flex: none;
+  }
+
+  .perfil-right {
+    width: 100%;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .perfil-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .perfil-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .perfil-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .perfil-avatar {
+    margin: 0 auto;
+  }
+}
